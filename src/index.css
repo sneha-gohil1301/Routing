@@ -1,0 +1,112 @@
+.blob-shape{
+    width:320px;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border-radius: 50% 60% 40% 60%/60% 40% 60% 40%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0);
+}
+.blob-shape img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.contact-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+/* Navbar
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  font-size: 14px;
+} */
+
+/* Header */
+.contact-header {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.contact-header h1 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.contact-form {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  background: white;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.contact-form input {
+  flex: 1;
+  padding: 15px 20px;
+  border: none;
+  outline: none;
+}
+
+.contact-form button {
+  background: #1f7a5a;
+  color: white;
+  border: none;
+  padding: 0 30px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Cards */
+.info-section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 80px;
+  flex-wrap: wrap;
+}
+
+.info-card {
+  background: #1f7a5a;
+  padding: 30px;
+  width: 260px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+  }
+
+  .contact-form {
+    flex-direction: column;
+    border-radius: 20px;
+  }
+
+  .contact-form button {
+    padding: 15px;
+  }
+}
